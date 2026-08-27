@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="100%" stop-color="#0a122c"/>
+    </linearGradient>
+    <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="400" fill="url(#bgGrad)" rx="8"/>
+
+  <!-- Tech details in bg -->
+  <path d="M 0,0 L 200,200 L 0,400 M 600,0 L 400,200 L 600,400" stroke="#1f2937" stroke-width="1" stroke-dasharray="4,4" opacity="0.3"/>
+
+  <!-- Left: Scanner Glassmorphic Display -->
+  <rect x="50" y="70" width="220" height="260" rx="16" fill="#111827" fill-opacity="0.8" stroke="url(#neonGrad)" stroke-width="1.5" filter="url(#glow)"/>
+  <text x="75" y="100" font-family="'Outfit', sans-serif" font-size="14" fill="#10b981" font-weight="bold" letter-spacing="1">QR SCANNER ACTIVE</text>
+  
+  <!-- Animated Scanner Laser Line -->
+  <line x1="70" y1="200" x2="250" y2="200" stroke="#10b981" stroke-width="3" filter="url(#glow)"/>
+  <rect x="70" y="180" width="180" height="40" fill="url(#neonGrad)" opacity="0.08" filter="url(#glow)"/>
+  
+  <!-- Stylized QR Code Graphic -->
+  <g transform="translate(100, 130)" stroke="#f3f4f6" stroke-width="3" fill="none">
+    <!-- QR Corners (Position Detection Patterns) -->
+    <!-- Top-Left -->
+    <rect x="0" y="0" width="20" height="20" rx="2" stroke="#10b981" stroke-width="4"/>
+    <rect x="6" y="6" width="8" height="8" rx="1" fill="#10b981" stroke="none"/>
+    <!-- Top-Right -->
+    <rect x="60" y="0" width="20" height="20" rx="2" stroke="#10b981" stroke-width="4"/>
+    <rect x="66" y="6" width="8" height="8" rx="1" fill="#10b981" stroke="none"/>
+    <!-- Bottom-Left -->
+    <rect x="0" y="60" width="20" height="20" rx="2" stroke="#10b981" stroke-width="4"/>
+    <rect x="6" y="66" width="8" height="8" rx="1" fill="#10b981" stroke="none"/>
+    
+    <!-- QR Center Random Bits -->
+    <path d="M 30,5 L 30,15 M 40,0 L 50,0 M 45,10 L 45,25 M 35,30 L 45,30 M 50,20 L 55,20 M 0,35 L 15,35 M 25,40 L 25,50 M 5,45 L 15,45 M 30,45 L 30,60 M 35,50 L 50,50 M 10,55 L 20,55 M 45,60 L 55,60 M 70,30 L 70,45 M 60,40 L 75,40 M 65,55 L 75,55" stroke="#94a3b8" stroke-width="3"/>
+  </g>
+  <rect x="100" y="305" width="120" height="12" rx="4" fill="#1f2937"/>
+  <circle cx="160" cy="311" r="3" fill="#10b981"/>
+
+  <!-- Right: Invoicing Widget & Graph -->
+  <g transform="translate(300, 70)">
+    <rect x="0" y="0" width="250" height="260" rx="16" fill="#1e293b" fill-opacity="0.6" stroke="#334155" stroke-width="1"/>
+    
+    <!-- Invoice Header -->
+    <text x="20" y="35" font-family="'Outfit', sans-serif" font-size="16" fill="#f3f4f6" font-weight="bold">Recent Invoices</text>
+    <rect x="160" y="20" width="70" height="20" rx="4" fill="#06b6d4" opacity="0.8"/>
+    <text x="175" y="33" font-family="sans-serif" font-size="10" fill="#fff" font-weight="bold">NEW BILL</text>
+
+    <!-- Billing Item 1 -->
+    <g transform="translate(20, 60)">
+      <circle cx="15" cy="15" r="15" fill="#10b981" fill-opacity="0.2"/>
+      <path d="M 11,15 L 14,18 L 20,12" stroke="#10b981" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <text x="40" y="14" font-family="sans-serif" font-size="12" fill="#e2e8f0" font-weight="bold">Item #4092</text>
+      <text x="40" y="26" font-family="sans-serif" font-size="9" fill="#64748b">10 mins ago</text>
+      <text x="160" y="20" font-family="'Outfit', sans-serif" font-size="14" fill="#10b981" font-weight="bold">+$48.50</text>
+    </g>
+
+    <!-- Billing Item 2 -->
+    <g transform="translate(20, 110)">
+      <circle cx="15" cy="15" r="15" fill="#10b981" fill-opacity="0.2"/>
+      <path d="M 11,15 L 14,18 L 20,12" stroke="#10b981" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <text x="40" y="14" font-family="sans-serif" font-size="12" fill="#e2e8f0" font-weight="bold">Item #4091</text>
+      <text x="40" y="26" font-family="sans-serif" font-size="9" fill="#64748b">1 hour ago</text>
+      <text x="160" y="20" font-family="'Outfit', sans-serif" font-size="14" fill="#10b981" font-weight="bold">+$120.00</text>
+    </g>
+
+    <!-- Small Stats Graph -->
+    <g transform="translate(20, 165)">
+      <rect x="0" y="0" width="210" height="75" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+      <path d="M 10,60 L 40,45 L 70,55 L 100,30 L 130,48 L 160,20 L 200,10" fill="none" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/>
+      <!-- Shadow of graph path -->
+      <path d="M 10,60 L 40,45 L 70,55 L 100,30 L 130,48 L 160,20 L 200,10 L 200,70 L 10,70 Z" fill="url(#neonGrad)" opacity="0.1"/>
+      <text x="15" y="20" font-family="sans-serif" font-size="10" fill="#06b6d4" font-weight="bold">Daily Earnings</text>
+      <text x="150" y="20" font-family="sans-serif" font-size="9" fill="#64748b">Total: $1,420</text>
+    </g>
+  </g>
+</svg>

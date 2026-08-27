@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="400" fill="url(#bgGrad)" rx="8"/>
+  
+  <!-- Floating background shapes -->
+  <circle cx="100" cy="150" r="120" fill="#ec4899" opacity="0.05" filter="url(#glow)"/>
+  <circle cx="500" cy="250" r="100" fill="#3b82f6" opacity="0.08" filter="url(#glow)"/>
+
+  <!-- Grid Lines -->
+  <path d="M 50,0 L 50,400 M 550,0 L 550,400 M 0,350 L 600,350" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Desktop Device Mockup Cover -->
+  <rect x="80" y="80" width="360" height="230" rx="10" fill="#1e293b" fill-opacity="0.8" stroke="#334155" stroke-width="2"/>
+  <rect x="80" y="80" width="360" height="25" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <circle cx="95" cy="92" r="4" fill="#ec4899"/>
+  <circle cx="107" cy="92" r="4" fill="#8b5cf6"/>
+  <circle cx="119" cy="92" r="4" fill="#3b82f6"/>
+
+  <!-- Desktop Web Content -->
+  <!-- Top bar logo & links -->
+  <rect x="150" y="89" width="35" height="6" rx="2" fill="#ec4899"/>
+  <rect x="300" y="89" width="20" height="5" rx="1.5" fill="#64748b"/>
+  <rect x="330" y="89" width="20" height="5" rx="1.5" fill="#64748b"/>
+  <rect x="360" y="89" width="20" height="5" rx="1.5" fill="#64748b"/>
+  <rect x="390" y="89" width="30" height="8" rx="3" fill="#8b5cf6"/>
+
+  <!-- Hero inside Desktop -->
+  <rect x="110" y="130" width="160" height="15" rx="4" fill="url(#accentGrad)" filter="url(#glow)"/>
+  <rect x="110" y="153" width="130" height="15" rx="4" fill="url(#accentGrad)"/>
+  <rect x="110" y="180" width="180" height="6" rx="2" fill="#64748b"/>
+  <rect x="110" y="192" width="150" height="6" rx="2" fill="#64748b"/>
+  <rect x="110" y="215" width="60" height="16" rx="4" fill="#3b82f6"/>
+
+  <!-- Desktop Feature boxes -->
+  <rect x="110" y="250" width="80" height="45" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <circle cx="130" cy="265" r="8" fill="#ec4899" opacity="0.8"/>
+  <rect x="120" y="280" width="40" height="4" rx="1" fill="#475569"/>
+
+  <rect x="200" y="250" width="80" height="45" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <circle cx="220" cy="265" r="8" fill="#8b5cf6" opacity="0.8"/>
+  <rect x="210" y="280" width="40" height="4" rx="1" fill="#475569"/>
+
+  <rect x="290" y="250" width="80" height="45" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <circle cx="310" cy="265" r="8" fill="#3b82f6" opacity="0.8"/>
+  <rect x="300" y="280" width="40" height="4" rx="1" fill="#475569"/>
+
+  <!-- Mobile Device Mockup Overlaying Desktop -->
+  <g transform="translate(390, 110)">
+    <!-- Shadow -->
+    <rect x="-3" y="3" width="126" height="236" rx="20" fill="#000" opacity="0.4" filter="url(#glow)"/>
+    <!-- Body -->
+    <rect x="0" y="0" width="120" height="230" rx="18" fill="#0f172a" stroke="url(#accentGrad)" stroke-width="2.5"/>
+    <!-- Speaker & Camera -->
+    <rect x="40" y="8" width="40" height="4" rx="2" fill="#334155"/>
+    <circle cx="90" cy="10" r="3" fill="#334155"/>
+    <!-- Screen Area -->
+    <rect x="6" y="22" width="108" height="190" rx="12" fill="#111827"/>
+    <!-- Mobile Content Wireframe -->
+    <rect x="16" y="35" width="88" height="10" rx="2.5" fill="url(#accentGrad)"/>
+    <rect x="16" y="50" width="60" height="8" rx="2" fill="url(#accentGrad)"/>
+    
+    <!-- Mobile Image box -->
+    <rect x="16" y="68" width="88" height="50" rx="4" fill="#1e293b"/>
+    <path d="M 16,105 L 46,85 L 66,100 L 96,80 L 104,86 L 104,118 L 16,118 Z" fill="#8b5cf6" opacity="0.4"/>
+    <circle cx="80" cy="82" r="5" fill="#ec4899"/>
+    
+    <!-- Mobile text lines -->
+    <rect x="16" y="130" width="88" height="4" rx="1" fill="#475569"/>
+    <rect x="16" y="138" width="88" height="4" rx="1" fill="#475569"/>
+    <rect x="16" y="146" width="70" height="4" rx="1" fill="#475569"/>
+    
+    <!-- CTA Button -->
+    <rect x="16" y="165" width="88" height="14" rx="4" fill="#3b82f6"/>
+    <rect x="36" y="170" width="48" height="4" rx="1" fill="#fff" opacity="0.8"/>
+  </g>
+</svg>
